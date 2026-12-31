@@ -141,3 +141,7 @@ configuration. Wheel metadata includes the neutral default so an isolated
 installed `solbeat gate` works without the repository checkout; installation
 does not configure Hermes, a scheduler, delivery, or the device-specific daily
 pulse.
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
